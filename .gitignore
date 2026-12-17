@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credenciais
+.env
+.env.*
+
+# Bases de dados
+data/raw/*
+data/processed/*
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Power BI
+*.bak
